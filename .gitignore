@@ -1,0 +1,112 @@
+# =====================
+# CLIPZ2K .gitignore
+# =====================
+
+# Build directories
+build/
+Builds/
+cmake-build-*/
+out/
+
+# JUCE / Projucer
+*.jucer.bak
+JuceLibraryCode/
+
+# IDE files
+## Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+x64/
+Debug/
+Release/
+
+## Xcode
+*.xcworkspace
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+## CLion / IntelliJ
+.idea/
+*.iml
+
+## VS Code
+.vscode/
+
+# Compiled binaries
+*.vst3
+*.component
+*.aaxplugin
+*.dll
+*.dylib
+*.so
+*.exe
+*.app
+
+# Object files
+*.o
+*.obj
+*.pch
+*.gch
+
+# Libraries
+*.lib
+*.a
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Log files
+*.log
+
+# Package files
+*.zip
+*.tar.gz
+*.dmg
+*.pkg
+*.msi
+
+# Test outputs
+test_output/
+*.wav
+*.aiff
+
+# User-specific
+local.properties
+*.local
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+compile_commands.json
