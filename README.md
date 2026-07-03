@@ -1,121 +1,43 @@
-# ★·.·´¯`·.·★ CLIPZ2K ★·.·´¯`·.·★
+<h3 align="center">
+  <img src="https://img.shields.io/badge/status-active-success?style=flat-square" alt="status">
+  <img src="https://img.shields.io/badge/license-GPLv3-blue?style=flat-square" alt="license">
+  <img src="https://img.shields.io/badge/platform-VST3%20%7C%20AU-lightgrey?style=flat-square" alt="platform">
+</h3>
 
-> **Современный клиппер/лимитер для экстремальной электронной музыки!!!**
+# CLIPZ2K
 
-![Status](https://img.shields.io/badge/status-in%20development-yellow)
-![License](https://img.shields.io/badge/license-GPLv3-blue)
-![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+VST3/AU клиппер/лимитер для экстремальной электронной музыки.
 
----
+## Features
 
-## 🎯 О проекте
+- 6 режимов клиппинга: Hard, Soft, Tube, Tape, Crush, Fold
+- Oversampling до 8x
+- Интерфейс в стиле японского веба 2000-х
+- Низкая латентность
 
-**CLIPZ2K** — это бесплатный VST3/AU плагин для агрессивного, но музыкального клиппинга. 
+## Parameters
 
-### Особенности
+| Параметр | Диапазон | Описание |
+|----------|----------|----------|
+| Drive | 0 — 48 dB | Входное усиление |
+| Ceiling | -12 — 0 dB | Максимальный выход |
+| Mix | 0 — 100% | Dry/Wet баланс |
+| Output | -24 — +12 dB | Выходное усиление |
 
-- **6 режимов клиппинга:** Hard, Soft, Tube, Tape, Crush, Fold
-- **Oversampling до 8x:** Чистый звук без aliasing
-- **Классный интерфейс:** я пока не знаю как описать
-- **Низкая латентность:** Подходит для live
-
----
-
-## 🎨 Скриншоты
-
-*Coming soon...*
-
----
-
-## 📥 Установка
-
-### Скачать
-
-*Релизы будут доступны на странице [Releases]()*
-
-### Сборка из исходников
-
-**Требования:**
-- JUCE 7.x
-- CMake 3.22+ или Projucer
-- Компилятор: MSVC 2022 / Xcode 14+ / GCC 11+
+## Build
 
 ```bash
-# Клонирование
-git clone https://github.com/YOUR_USERNAME/CLIPZ2K.git
-cd CLIPZ2K
-
-# Сборка через CMake
+git clone https://github.com/hkr136/clipz2k.git
+cd clipz2k
 mkdir build && cd build
-cmake ..
+cmake .. -DJUCE_DIR=/path/to/JUCE
 cmake --build . --config Release
 ```
 
----
+## License
 
-## 🎛️ Параметры
+GPLv3 — см. [LICENSE](LICENSE)
 
-| Параметр | Описание | Диапазон |
-|----------|----------|----------|
-| **Drive** | Входное усиление | 0 — 48 dB |
-| **Ceiling** | Максимальный выход | -12 — 0 dB |
-| **Mix** | Dry/Wet баланс | 0 — 100% |
-| **Output** | Выходное усиление | -24 — +12 dB |
+## Author
 
-### Режимы клиппинга
-
-| Режим | Характер |
-|-------|----------|
-| **Hard** | Жёсткий digital clip, максимум громкости |
-| **Soft** | Плавное насыщение (tanh), музыкальный |
-| **Tube** | Ламповый характер, тёплый |
-| **Tape** | Магнитная лента, винтаж |
-| **Crush** | Bit crushing, lo-fi грязь |
-| **Fold** | Wave folding, безумие |
-
----
-
-## 📖 Документация
-
-- [Концепция проекта](docs/CONCEPT.md)
-- [План разработки](docs/ROADMAP.md)
-- [Техническая спецификация](docs/TECHNICAL_SPEC.md)
-- [Дизайн интерфейса](docs/UI_DESIGN.md)
-
----
-
-## 🤝 Вклад в проект
-
-Проект открыт для контрибуций! 
-
-1. Fork репозитория
-2. Создайте feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit изменений (`git commit -m 'Add amazing feature'`)
-4. Push в branch (`git push origin feature/amazing-feature`)
-5. Откройте Pull Request
-
----
-
-## 📜 Лицензия
-
-Распространяется под лицензией **GPLv3**. См. файл [LICENSE](LICENSE) для деталей.
-
-Это означает:
-- ✅ Бесплатное использование
-- ✅ Модификация исходного кода
-- ✅ Распространение
-- ⚠️ Производные работы должны быть под той же лицензией
-
----
-
-## 🙏 Благодарности
-
-- [JUCE](https://juce.com/) — фреймворк для аудио-плагинов
-
----
-
-
-
-<p align="center">
-  <b>★ Made with love for the loudness ★</b>
-</p>
+[hkr136](https://github.com/hkr136)
