@@ -34,6 +34,23 @@ cmake .. -DJUCE_DIR=/path/to/JUCE
 cmake --build . --config Release
 ```
 
+## Architecture
+
+```
+CLIPZ2K/
+├── Source/
+│   ├── PluginProcessor.h/cpp  # Аудио-процессор
+│   ├── PluginEditor.h/cpp     # GUI
+│   ├── DSP/Clipper.h          # Основной процессор
+│   └── Utils/Constants.h      # Цвета, параметры
+└── Presets/                   # Пресеты
+```
+
+## Roadmap
+
+- [ ] Waveform Display
+- [ ] Factory Presets
+
 ## License
 
 GPLv3 — см. [LICENSE](LICENSE)
